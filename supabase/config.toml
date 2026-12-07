@@ -1,0 +1,10 @@
+# Minimal Supabase CLI config for Smart Pantry. `supabase link` connects it to your hosted project.
+project_id = "smart-pantry"
+
+[functions.ai]
+# The platform checks the caller's sign-in token before the function runs.
+verify_jwt = true
+
+[auth]
+site_url = "http://localhost:8888"
+additional_redirect_urls = ["http://localhost:8888"]

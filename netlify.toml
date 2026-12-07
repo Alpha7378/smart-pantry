@@ -1,0 +1,5 @@
+# Netlify serves the static front end from /public. No build step is needed.
+# Security and cache headers live in public/_headers, so they also apply to drag-and-drop deploys.
+[build]
+  publish = "public"
+  command = ""

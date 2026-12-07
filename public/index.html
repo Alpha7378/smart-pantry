@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Smart Pantry</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="shell">
+  <aside class="side">
+    <div class="brand"><span data-logo></span>Smart Pantry</div>
+    <nav class="nav" id="sidenav" aria-label="Main"></nav>
+    <a class="btn ask" href="#assistant" data-nav="assistant" data-ask>Ask the assistant</a>
+  </aside>
+  <div>
+    <header class="topbar"><div class="brand"><span data-logo></span>Smart Pantry</div><a class="iconbtn" href="#assistant" aria-label="Kitchen assistant"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg></a></header>
+    <main id="view">
+      <div class="empty" style="padding-top:18vh"><h3>Smart Pantry</h3><p>Opening your kitchen…</p><div class="spin" style="margin:18px auto 0"></div></div>
+    </main>
+  </div>
+</div>
+<nav class="bottom" id="bottom" aria-label="Main"></nav>
+<div id="modals"></div>
+<script src="vendor/supabase-2.119.2.js"></script>
+<script src="config.js"></script>
+<script src="data.js"></script>
+<script src="store.js"></script>
+<script src="runtime.js"></script>
+<script src="ai.js"></script>
+<script src="ui.js"></script>
+<script src="views1.js"></script>
+<script src="views2.js"></script>
+<script src="views3.js"></script>
+<script src="auth.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

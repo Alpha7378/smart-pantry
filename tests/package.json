@@ -1,0 +1,10 @@
+{
+  "name": "smart-pantry-tests",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test:db": "node rls.test.mjs",
+    "test:ai": "deno test --allow-env ../supabase/functions/ai/handler_test.ts"
+  },
+  "devDependencies": { "@electric-sql/pglite": "0.6.1" }
+}
