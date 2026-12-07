@@ -75,7 +75,17 @@ window.SP_CONFIG = {
 
 The publishable key is designed to be public. Row-level security decides what it can reach. **Never** put the secret key or your Anthropic key in this file.
 
-## 5. Deploy to Netlify
+## Live deployment (current)
+
+| Piece | Where |
+|---|---|
+| Website | Vercel project `smart-pantry` (team EVANSCOAPPS), production URL https://smart-pantry-three-wine.vercel.app. It redeploys automatically on every push to `main`. `vercel.json` publishes `public/` with the security headers. |
+| Supabase | Project `smart-pantry` (ref `gfcybanyaqtonmvccbir`, Sydney). Migrations applied; `ai` Edge Function deployed |
+| Secret to set | `ANTHROPIC_API_KEY` under Supabase → Edge Functions → Secrets |
+
+The Netlify steps below still work if you ever want to move hosts.
+
+## 5. Deploy to Netlify (alternative)
 
 Pick one:
 
